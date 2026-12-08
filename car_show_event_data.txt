@@ -1,6 +1,0 @@
-id,date,location,event_name,description
-1,2025-08-09,Downtown Stevens Point,Riverfront Vintage Car Show,Main judged competition with trophies
-2,2025-08-10,Downtown Stevens Point,Classic Cruise Night,Evening city cruise with live music
-3,2025-08-16,Mid-State Fairgrounds,Muscle Car Shootout,Burnout and dyno exhibition
-4,2025-08-23,Mid-State Fairgrounds,Imports & Euro Day,Focus on imports and European classics
-5,2025-09-01,College Parking Lot A,Back-to-School Car Meet,Casual meet-up and photo session
